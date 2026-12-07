@@ -6,6 +6,10 @@ const app = express();
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+app.get("/", (req, res) => {
+    res.json({ message: "145_API_Deployment is running", endpoints: "/api/komik" });
+});
+
 let databaseReady = false;
 let databasePromise = null;
 
